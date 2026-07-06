@@ -1,0 +1,98 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Breadcrumb from '../components/Breadcrumb.astro';
+import StepsForm from '../components/StepsForm.astro';
+import SchemaMarkup from '../components/SchemaMarkup.astro';
+
+const title = "Monte-Escalier en Copropriété Bouches-du-Rhône | Vote AG & Droits PMR";
+const description = "Guide pratique pour faire voter l'installation d'un monte-escalier dans les parties communes d'une copropriété à Marseille ou dans le 13.";
+
+const breadcrumbItems = [
+  { label: "Accueil", href: "/" },
+  { label: "Monte-escalier en Copropriété" }
+];
+---
+
+<Layout title={title} description={description}>
+  <SchemaMarkup
+    slot="head"
+    pageUrl="https://monte-escalier-bouches-du-rhone.fr/monte-escalier-copropriete/"
+    pageTitle={title}
+    pageDescription={description}
+    breadcrumbItems={breadcrumbItems}
+  />
+  <Breadcrumb items={breadcrumbItems} />
+
+  <section style="padding: 50px 0 80px; background-color: var(--card-bg);">
+    <div class="container">
+      <div style="text-align: center; max-width: 800px; margin: 0 auto 50px;">
+        <span class="badge-pill" style="margin-bottom: 15px;">🏢 Vie Collective &amp; Accessibilité</span>
+        <h1 style="font-family: var(--font-heading); font-size: 36px; font-weight: 800; color: var(--primary); margin-bottom: 15px;">
+          Installer un Monte-Escalier en Copropriété dans les Bouches-du-Rhône (13)
+        </h1>
+        <p style="font-size: 18px; color: var(--text-muted); line-height: 1.6;">
+          Les immeubles marseillais anciens et résidences collectives du 13 possèdent souvent des escaliers communs escarpés sans ascenseur. Découvrez comment faire voter l'installation d'un fauteuil élévateur PMR en assemblée générale.
+        </p>
+      </div>
+
+      <div class="two-column-layout" style="align-items: start;">
+        <!-- Left: Content Guide -->
+        <div style="font-size: 18px; line-height: 1.7; color: var(--text);">
+          <h2 style="font-size: 24px; font-weight: 800; color: var(--primary); margin-top: 30px; margin-bottom: 15px; border-bottom: 2px solid var(--border-color); padding-bottom: 8px;">
+            1. Le cadre légal : Droits et liberté du senior
+          </h2>
+          <p style="margin-bottom: 15px;">
+            La loi du 10 juillet 1965 sur la copropriété autorise chaque copropriétaire à réaliser, à ses frais, des travaux d'accessibilité dans les parties communes. L'assemblée générale ne peut pas s'opposer de manière arbitraire à ces travaux s'ils ne portent pas atteinte à la structure de l'immeuble ou à la sécurité des autres occupants.
+          </p>
+          <p style="margin-bottom: 15px;">
+            Les travaux d'adaptation PMR sont votés en AG à la <strong>majorité simple de l'article 24</strong> (majorité des voix des copropriétaires présents ou représentés).
+          </p>
+
+          <h2 style="font-size: 24px; font-weight: 800; color: var(--primary); margin-top: 35px; margin-bottom: 15px; border-bottom: 2px solid var(--border-color); padding-bottom: 8px;">
+            2. La contrainte technique : Sécurité incendie et évacuation
+          </h2>
+          <p style="margin-bottom: 15px;">
+            C'est le point de vigilance majeur des syndics à Marseille. Les réglementations de sécurité incendie imposent de conserver un **passage libre minimal** dans la cage d'escalier commune pour l'évacuation des résidents et le passage des brancards des sapeurs-pompiers :
+          </p>
+          <ul style="padding-left: 20px; margin-bottom: 20px; display: flex; flex-direction: column; gap: 8px;">
+            <li><strong>Largeur minimale restante :</strong> En général, l'escalier doit conserver une largeur libre de <strong>80 cm minimum</strong> (parfois tolérée à 70 cm selon les dérogations locales pour bâti ancien).</li>
+            <li><strong>Modèles repliables :</strong> Le monte-escalier doit obligatoirement posséder une assise, des accoudoirs et un repose-pieds repliables pour libérer l'espace lorsqu'il n'est pas utilisé.</li>
+            <li><strong>Clé de contact ou code :</strong> Pour éviter que des personnes non autorisées (notamment des enfants) n'utilisent l'appareil, le monte-escalier de partie commune est verrouillé avec une clé ou un code d'activation.</li>
+          </ul>
+
+          <h2 style="font-size: 24px; font-weight: 800; color: var(--primary); margin-top: 35px; margin-bottom: 15px; border-bottom: 2px solid var(--border-color); padding-bottom: 8px;">
+            3. Les étapes de la procédure d'installation
+          </h2>
+          <ol style="padding-left: 20px; margin-bottom: 25px; display: flex; flex-direction: column; gap: 12px;">
+            <li><strong>Faire réaliser des devis détaillés :</strong> Sollicitez un installateur agréé du 13 qui réalisera une étude technique en tenant compte du passage libre et vous remettra les plans d'implantation.</li>
+            <li><strong>Notifier le syndic :</strong> Envoyez un courrier recommandé avec accusé de réception au syndic de copropriété pour demander l'inscription du projet à l'ordre du jour de la prochaine AG, en joignant les descriptifs techniques et plans d'assurance décennale de l'artisan.</li>
+            <li><strong>Le vote en AG :</strong> Présentez votre projet (à vos frais exclusifs). Le vote se fait à la majorité simple.</li>
+            <li><strong>Travaux et réception :</strong> Après le vote (et le délai de recours légal de 2 mois), l'installateur procède à la pose, généralement réalisée en une seule journée.</li>
+          </ol>
+
+          <div style="background: var(--primary-light); border: 2px solid var(--border-color); padding: 25px; border-radius: var(--radius-md); margin-top: 40px;">
+            <h3 style="font-size: 20px; font-weight: 800; color: var(--primary); margin-bottom: 15px;">📝 Modèle de lettre de notification au syndic</h3>
+            <p style="font-size: 15px; line-height: 1.6; color: var(--text-muted); font-family: var(--font-mono); background: white; padding: 20px; border-radius: var(--radius-sm); border: 1px solid var(--border-color); white-space: pre-wrap;">Objet : Demande d'inscription d'une résolution à l'ordre du jour de la prochaine Assemblée Générale - Travaux d'accessibilité PMR.
+
+Madame, Monsieur le Syndic,
+
+Étant copropriétaire de l'immeuble situé [Adresse de la copropriété], je vous sollicite afin d'inscrire la résolution suivante à l'ordre du jour de notre prochaine assemblée générale :
+
+"Autorisation donnée à [Votre Nom] d'installer à ses frais exclusifs un monte-escalier électrique repliable dans les parties communes (cage d'escalier) pour des raisons de maintien à domicile PMR."
+
+Vous trouverez ci-joint le plan d'implantation technique de la société certifiée RGE, confirmant le respect des normes d'évacuation de sécurité incendie (passage libre préservé), ainsi que l'attestation d'assurance décennale.
+
+Je vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées.
+
+[Votre Signature]</p>
+          </div>
+        </div>
+
+        <!-- Right: Form -->
+        <div>
+          <StepsForm />
+        </div>
+      </div>
+    </div>
+  </section>
+</Layout>
